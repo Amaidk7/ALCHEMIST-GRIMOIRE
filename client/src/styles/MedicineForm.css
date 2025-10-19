@@ -1,0 +1,162 @@
+.medicine-form {
+  background: linear-gradient(135deg, #F3E8FF 0%, #FCE7F3 100%);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  border: 2px solid #D8B4FE;
+}
+
+.medicine-form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.medicine-form-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #6B21A8;
+}
+
+.close-form-btn {
+  background: none;
+  border: none;
+  color: #6B7280;
+  cursor: pointer;
+  padding: 0.25rem;
+}
+
+.close-form-btn:hover {
+  color: #374151;
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  border: 2px solid #D8B4FE;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #8B5CF6;
+}
+
+.form-select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  border: 2px solid #D8B4FE;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  background: white;
+}
+
+.form-select:focus {
+  outline: none;
+  border-color: #8B5CF6;
+}
+
+.time-inputs-label {
+  display: block;
+  color: #6B21A8;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.time-input-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.time-input-row input {
+  flex: 1;
+}
+
+.remove-time-btn {
+  padding: 0 1rem;
+  background: #EF4444;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.remove-time-btn:hover {
+  background: #DC2626;
+}
+
+.add-time-btn {
+  background: none;
+  border: none;
+  color: #8B5CF6;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0;
+  margin-bottom: 1rem;
+}
+
+.add-time-btn:hover {
+  color: #7C3AED;
+}
+
+.form-textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  border: 2px solid #D8B4FE;
+  font-size: 1rem;
+  font-family: inherit;
+  resize: vertical;
+  margin-bottom: 1rem;
+}
+
+.form-textarea:focus {
+  outline: none;
+  border-color: #8B5CF6;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.submit-btn {
+  flex: 1;
+  background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+  color: white;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, #7C3AED 0%, #DB2777 100%);
+}
+
+.cancel-btn {
+  flex: 1;
+  background: #D1D5DB;
+  color: #374151;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.cancel-btn:hover {
+  background: #9CA3AF;
+}

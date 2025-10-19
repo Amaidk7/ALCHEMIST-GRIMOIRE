@@ -1,0 +1,68 @@
+.fortune-teller {
+  background: linear-gradient(135deg, #4C1D95 0%, #6B21A8 50%, #C026D3 100%);
+  border-radius: 1rem;
+  padding: 2rem;
+  color: white;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+  border: 4px solid #FCD34D;
+}
+
+.fortune-teller-content {
+  text-align: center;
+}
+
+.fortune-teller-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.fortune-prediction-box {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  min-height: 6.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fortune-loading {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.fortune-prediction-text {
+  font-size: 1.25rem;
+  font-style: italic;
+}
+
+.fortune-btn {
+  background: #FCD34D;
+  color: #6B21A8;
+  padding: 0.75rem 2rem;
+  border-radius: 9999px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.fortune-btn:hover {
+  background: #FDE047;
+  transform: scale(1.05);
+}
+
+.fortune-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}

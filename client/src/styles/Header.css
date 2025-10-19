@@ -1,0 +1,61 @@
+.header {
+  background: linear-gradient(to right, #6B21A8, #7E22CE, #C026D3);
+  color: white;
+  padding: 1.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  border-bottom: 4px solid #FCD34D;
+}
+
+.header-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.header-subtitle {
+  color: #E9D5FF;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+}
+
+.header-user {
+  text-align: right;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.header-user-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.header-user-time {
+  font-size: 0.875rem;
+  color: #E9D5FF;
+}
+
+.header-logout-btn {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.75rem;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+.header-logout-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}

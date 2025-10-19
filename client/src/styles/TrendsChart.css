@@ -1,0 +1,56 @@
+.trends-chart {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  grid-column: 1 / -1;
+}
+
+.trends-chart-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #6B21A8;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.chart-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 12rem;
+  gap: 1rem;
+}
+
+.chart-bar-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.chart-bar {
+  width: 100%;
+  background: linear-gradient(to top, #8B5CF6, #EC4899);
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+  transition: all 0.5s ease;
+}
+
+.chart-bar:hover {
+  background: linear-gradient(to top, #7C3AED, #DB2777);
+}
+
+.chart-label {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.chart-value {
+  font-size: 0.75rem;
+  color: #6B7280;
+}

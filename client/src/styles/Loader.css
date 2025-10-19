@@ -1,0 +1,22 @@
+.loader-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #F3E8FF 0%, #FCE7F3 50%, #E0E7FF 100%);
+}
+
+.loader-content {
+  text-align: center;
+}
+
+.loader-icon {
+  color: #8B5CF6;
+  margin: 0 auto 1rem;
+}
+
+.loader-text {
+  font-size: 1.25rem;
+  color: #6B21A8;
+  font-weight: 600;
+}
